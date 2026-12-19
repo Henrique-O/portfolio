@@ -169,20 +169,7 @@
     });
   }
 
-  /* ---------- 8. Botões magnéticos ---------- */
-  if (finePointer && !reduce) {
-    $$('.magnetic').forEach((el) => {
-      el.addEventListener('pointermove', (e) => {
-        const r = el.getBoundingClientRect();
-        const dx = e.clientX - (r.left + r.width / 2);
-        const dy = e.clientY - (r.top + r.height / 2);
-        el.style.transform = `translate(${dx * 0.25}px, ${dy * 0.35}px)`;
-      });
-      el.addEventListener('pointerleave', () => { el.style.transform = ''; });
-    });
-  }
-
-  /* ---------- 9. Copiar e-mail ---------- */
+  /* ---------- 8. Copiar e-mail ---------- */
   $$('[data-copy]').forEach((btn) => {
     btn.addEventListener('click', async () => {
       try {
