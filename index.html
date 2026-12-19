@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Henrique Oliveira · Front-end & UX/UI</title>
+  <meta name="description" content="Portfólio de Henrique Oliveira: desenvolvimento front-end, UX/UI e prototipação no Figma.">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#topo" class="nav__logo" aria-label="Início">HO<span>.</span></a>
+    <nav class="nav__links">
+      <a href="#trabalhos" data-nav>Trabalhos</a>
+      <a href="#sobre" data-nav>Sobre</a>
+      <a href="#processo" data-nav>Processo</a>
+      <a href="#contato" class="nav__cta magnetic">Contato</a>
+    </nav>
+  </header>
+
+  <main id="topo">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <p class="eyebrow" data-intro="0"><span class="dot"></span> Disponível para novas oportunidades</p>
+      <h1 class="hero__title" data-split>
+        Eu desenho a interface<br>
+        <em>e escrevo o <span class="mark" data-word>código<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 16 C 60 6, 130 4, 200 10 S 280 18, 296 8"/></svg></span></em>
+        dela.<span class="caret" data-word aria-hidden="true"></span>
+      </h1>
+      <p class="hero__lead" data-intro="1">
+        Sou Henrique, desenvolvedor front-end e designer UX/UI. Há 4 anos levo produtos
+        do protótipo no Figma até a tela do usuário: apps, sites e identidades visuais.
+      </p>
+      <div class="hero__actions" data-intro="2">
+        <a href="#trabalhos" class="btn btn--primary magnetic"><span>Ver trabalhos</span> <i class="arrow">↓</i></a>
+        <a href="#contato" class="btn btn--ghost magnetic"><span>Falar comigo</span></a>
+      </div>
+
+      <ul class="hero__facts" data-intro="3">
+        <li><strong><span data-count="4">0</span>+</strong><span>anos em desenvolvimento</span></li>
+        <li><strong>App</strong><span>em produção, do design ao front</span></li>
+        <li><strong>UX/UI</strong><span>para empresa de grande porte</span></li>
+        <li><strong>Marca</strong><span>manual de identidade completo</span></li>
+      </ul>
+    </section>
+
+    <!-- ===================== FAIXA ===================== -->
+    <section class="marquee" aria-label="Áreas de atuação">
+      <div class="marquee__track">
+        <ul class="marquee__group">
+          <li>UX/UI</li><li>Figma</li><li>Prototipação</li><li>Front-end</li>
+          <li>Apps mobile</li><li>Design system</li><li>Identidade visual</li><li>Sites</li>
+        </ul>
+        <ul class="marquee__group" aria-hidden="true">
+          <li>UX/UI</li><li>Figma</li><li>Prototipação</li><li>Front-end</li>
+          <li>Apps mobile</li><li>Design system</li><li>Identidade visual</li><li>Sites</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== TRABALHOS ===================== -->
+    <section class="work" id="trabalhos">
+      <div class="section-head" data-reveal>
+        <p class="kicker">01 · Trabalhos selecionados</p>
+        <h2>Projetos em que pus a mão no design e no código.</h2>
+      </div>
+
+      <!-- CASE 1: BARATÃO -->
+      <article class="case" data-case>
+        <div class="case__visual case__visual--app" data-tilt>
+          <!-- Troque os blocos .phone__screen por prints reais: <img src="assets/baratao-1.png" alt="..."> -->
+          <div class="phone phone--back" data-speed="-0.08"><div class="phone__screen"><span>Tela 2</span></div></div>
+          <div class="phone" data-speed="0.06"><div class="phone__screen"><span>Tela do app<br>Baratão</span></div></div>
+          <span class="case__num" aria-hidden="true">01</span>
+        </div>
+        <div class="case__body">
+          <p class="case__tag" data-reveal>App mobile · UX/UI · Front-end</p>
+          <h3 data-reveal>Baratão Combustíveis</h3>
+          <p class="case__summary" data-reveal>
+            Trabalho no aplicativo da rede Baratão Combustíveis cuidando da experiência e da
+            interface de ponta a ponta: pesquiso o problema, desenho a solução no Figma e
+            implemento no front do app.
+          </p>
+          <dl class="case__meta">
+            <div data-reveal><dt>Meu papel</dt><dd>UX/UI Designer e desenvolvedor front-end</dd></div>
+            <div data-reveal><dt>Entregas</dt><dd>Redesenho de telas, melhorias de usabilidade, componentes e implementação</dd></div>
+            <div data-reveal><dt>Ferramentas</dt><dd>Figma, protótipos navegáveis, front-end mobile</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- CASE 2: BBTS -->
+      <article class="case case--reverse" data-case>
+        <div class="case__visual case__visual--brand" data-tilt>
+          <!-- Troque pelas páginas do manual (se puder mostrar) -->
+          <div class="sheet sheet--3" data-speed="-0.05"></div>
+          <div class="sheet sheet--2" data-speed="-0.02"></div>
+          <div class="sheet sheet--1" data-speed="0.04">
+            <span class="sheet__label">Manual de<br>identidade</span>
+            <div class="sheet__swatches"><i></i><i></i><i></i><i></i></div>
+            <span class="sheet__type">Aa</span>
+          </div>
+          <span class="case__num" aria-hidden="true">02</span>
+        </div>
+        <div class="case__body">
+          <p class="case__tag" data-reveal>Branding · UX/UI · Design de interface</p>
+          <h3 data-reveal>BBTS</h3>
+          <p class="case__summary" data-reveal>
+            Atuo com UX/UI para a BBTS. Criei o manual de identidade visual, com regras de
+            uso de marca, cores, tipografia e aplicações, e sou responsável por interfaces
+            e peças gráficas do dia a dia.
+          </p>
+          <dl class="case__meta">
+            <div data-reveal><dt>Meu papel</dt><dd>Designer UX/UI e de marca</dd></div>
+            <div data-reveal><dt>Entregas</dt><dd>Manual de identidade, interfaces, artes e materiais visuais</dd></div>
+            <div data-reveal><dt>Ferramentas</dt><dd>Figma, design system, prototipação</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- CASE 3: WISHES -->
+      <article class="case" data-case>
+        <div class="case__visual case__visual--web" data-tilt>
+          <div class="browser" data-speed="0.04">
+            <div class="browser__bar"><i></i><i></i><i></i><span>wishesconteudos.com</span></div>
+            <div class="browser__view">
+              <img src="assets/wishes-full.jpg" alt="Página completa do site da Wishes Conteúdos: hero azul-marinho com o símbolo W dourado, seções de serviços, método, resultados, portfólio, depoimentos e contato." loading="lazy">
+            </div>
+          </div>
+          <span class="browser__hint" aria-hidden="true">Passe o mouse para rolar o site</span>
+          <span class="case__num" aria-hidden="true">03</span>
+        </div>
+        <div class="case__body">
+          <p class="case__tag" data-reveal>Site institucional · Design + Desenvolvimento</p>
+          <h3 data-reveal>Wishes Conteúdos</h3>
+          <p class="case__summary" data-reveal>
+            Criei do zero o site da Wishes Conteúdos, agência de conteúdo, comunicação e influência:
+            estrutura, layout, microanimações, desenvolvimento e publicação, incluindo a configuração
+            de domínio e DNS para colocar o site no ar.
+          </p>
+          <dl class="case__meta">
+            <div data-reveal><dt>Meu papel</dt><dd>Design, desenvolvimento e deploy</dd></div>
+            <div data-reveal><dt>Entregas</dt><dd>Site one-page responsivo, animações de interface, publicação e domínio</dd></div>
+            <div data-reveal><dt>Ferramentas</dt><dd>Figma, HTML, CSS, JavaScript</dd></div>
+          </dl>
+          <a class="case__link" href="https://wishesconteudos.com/" target="_blank" rel="noopener" data-reveal>Ver site no ar <i class="arrow">↗</i></a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="about" id="sobre">
+      <div class="section-head" data-reveal>
+        <p class="kicker">02 · Sobre</p>
+        <h2>Entre o design e o desenvolvimento.</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text" data-lit>
+          <p>
+            Comecei no desenvolvimento e fui puxado para o design porque queria entender
+            por que uma tela funciona ou não. Hoje trabalho nas duas pontas: penso a
+            experiência, desenho a interface e implemento.
+          </p>
+          <p>
+            Isso faz diferença no dia a dia. Quando desenho, já sei o que é viável de construir.
+            Quando codifico, mantenho a fidelidade ao design e sei conversar com quem desenhou.
+          </p>
+        </div>
+        <div class="about__skills">
+          <div class="skill-group" data-reveal>
+            <h4>Design</h4>
+            <ul data-chips>
+              <li>UX/UI</li><li>Figma</li><li>Prototipação</li><li>Design system</li>
+              <li>Identidade visual</li><li>Peças gráficas</li>
+            </ul>
+          </div>
+          <div class="skill-group" data-reveal>
+            <h4>Desenvolvimento</h4>
+            <ul data-chips>
+              <li>Front-end</li><li>Apps mobile</li><li>HTML</li><li>CSS</li>
+              <li>JavaScript</li><li>Git</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROCESSO ===================== -->
+    <section class="process" id="processo">
+      <div class="section-head" data-reveal>
+        <p class="kicker">03 · Como eu trabalho</p>
+        <h2>Do problema ao código em produção.</h2>
+      </div>
+      <div class="steps-wrap">
+        <div class="steps__line" aria-hidden="true"><span></span></div>
+        <ol class="steps">
+          <li data-reveal>
+            <span class="steps__n">01</span>
+            <h4>Entender</h4>
+            <p>Converso com quem usa e com quem pede. Antes de abrir o Figma, quero saber qual problema estou resolvendo.</p>
+          </li>
+          <li data-reveal>
+            <span class="steps__n">02</span>
+            <h4>Desenhar</h4>
+            <p>Wireframes, interface e protótipo navegável no Figma, seguindo a identidade e os componentes do produto.</p>
+          </li>
+          <li data-reveal>
+            <span class="steps__n">03</span>
+            <h4>Validar</h4>
+            <p>Testo o fluxo com o protótipo e ajusto antes de virar código, que é onde mudar custa mais caro.</p>
+          </li>
+          <li data-reveal>
+            <span class="steps__n">04</span>
+            <h4>Construir</h4>
+            <p>Implemento o front fiel ao design, responsivo e organizado em componentes reaproveitáveis.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section class="contact" id="contato">
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text><textPath href="#circ">aberto a vagas · front-end · ux/ui · </textPath></text>
+        </svg>
+        <span>✦</span>
+      </div>
+      <p class="kicker kicker--light" data-reveal>04 · Contato</p>
+      <h2 data-split>Vamos construir alguma coisa juntos?</h2>
+      <p class="contact__lead" data-reveal>Estou aberto a vagas de front-end, UX/UI ou posições híbridas, e a projetos freelance.</p>
+      <div class="contact__mailrow" data-reveal>
+        <a class="contact__mail" href="mailto:henriqueodr@gmail.com">henriqueodr@gmail.com</a>
+        <button class="copy" type="button" data-copy="henriqueodr@gmail.com">Copiar</button>
+      </div>
+      <ul class="contact__links" data-reveal>
+        <!-- Preencha com seus links reais -->
+        <li><a class="magnetic" href="#" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a class="magnetic" href="#" target="_blank" rel="noopener">GitHub ↗</a></li>
+        <li><a class="magnetic" href="#" target="_blank" rel="noopener">Currículo (PDF) ↗</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Henrique Oliveira</span>
+    <span>Desenhado no Figma, construído à mão.</span>
+    <a href="#topo" class="to-top magnetic" aria-label="Voltar ao topo">↑</a>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
